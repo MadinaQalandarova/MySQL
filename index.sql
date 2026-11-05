@@ -25,3 +25,6 @@
 -- SQL da ASC va DESC kalit so'zlari ma'lumotlarni saralash (tartiblash) uchun ORDER BY buyrug'i bilan birga ishlatiladi:
 -- • ASC (Ascending) — ma'lumotlarni o'sish tartibida (kichikdan kattaga, A dan Z gacha) saralaydi.
 -- • DESC (Descending) — ma'lumotlarni kamayish tartibida (kattadan kichikka, Z dan A gacha) saralaydi.
+
+-- Aggregat funksiya — jadvaldagi ko’p qatorni qayta ishlab,
+-- bitta yig’ma qiymat qaytaradigan funksiya. Asosiylari: COUNT, SUM, AVG, MIN, MAX.
